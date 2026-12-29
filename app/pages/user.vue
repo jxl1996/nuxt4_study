@@ -1,4 +1,10 @@
 <template>
-    <div>page/user.vue </div>
-    <nuxt-page></nuxt-page>
+    <div>用户页面</div>
+    <nuxt-page />
 </template>
+
+<script lang="ts" setup>
+useHead({
+    title: '用户页面',
+})
+</script>
