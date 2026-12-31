@@ -1,6 +1,9 @@
 <template>
   <div>
-    <nuxt-page></nuxt-page>
+    <nuxt-layout>
+      <nuxt-page></nuxt-page>
+    </nuxt-layout>
+
   </div>
 </template>
 
@@ -9,4 +12,6 @@
 useHead({
     title: 'Mynuxt',
 })
+
+
 </script>

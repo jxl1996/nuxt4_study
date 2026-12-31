@@ -1,10 +1,20 @@
+<script setup lang="ts">
+definePageMeta({
+  layout: 'user',
+})
+
+
+function setLayout() {
+  setPageLayout('default')
+}
+
+</script>
+
 <template>
-    <div>用户页面</div>
-    <nuxt-page />
+<div>我的页面</div>
+  <button @click="setLayout">切换成默认布局</button>
 </template>
 
-<script lang="ts" setup>
-useHead({
-    title: '用户页面',
-})
-</script>
+<style scoped>
+
+</style>
