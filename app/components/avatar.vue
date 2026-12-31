@@ -3,7 +3,7 @@
 </script>
 
 <template>
-  $END$
+<div>用户的头像组件</div>
 </template>
 
 <style scoped>

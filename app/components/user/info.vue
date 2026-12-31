@@ -3,7 +3,9 @@
 </script>
 
 <template>
-  $END$
+<div>
+  用户的信息组件
+</div>
 </template>
 
 <style scoped>
